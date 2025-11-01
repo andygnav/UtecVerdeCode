@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f5e9; /* Tono verde claro */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+h1 {
+    color: #2e7d32; /* Verde más oscuro */
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.description {
+    text-align: center;
+    margin-bottom: 25px;
+    font-style: italic;
+    color: #555;
+}
+
+/* --- Formulario --- */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4caf50; /* Verde principal */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #388e3c;
+}
+
+/* --- Resultado y Historial --- */
+.result-box {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+    border: 2px solid #4caf50;
+    border-radius: 8px;
+    background-color: #f1f8e9;
+}
+
+.result-value {
+    font-size: 2em;
+    font-weight: bold;
+    color: #2e7d32;
+    margin: 10px 0 0;
+}
+
+.hidden {
+    display: none;
+}
+
+.history-area {
+    margin-top: 40px;
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+}
+
+.history-area h2 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+#clear-history {
+    background-color: #d32f2f; /* Rojo para advertencia */
+    margin-bottom: 15px;
+}
+
+#clear-history:hover {
+    background-color: #b71c1c;
+}
+
+#history-list {
+    list-style: none;
+    padding: 0;
+}
+
+#history-list li {
+    background-color: #fafafa;
+    border: 1px solid #eee;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#history-list li strong {
+    color: #2e7d32;
+}
